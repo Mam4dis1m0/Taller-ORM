@@ -1,0 +1,22 @@
+{
+  "name": "biblioteca-digital-ts",
+  "version": "1.0.0",
+  "description": "Backend de biblioteca digital con TypeScript + TypeORM",
+  "scripts": {
+    "migration:run": "ts-node ./node_modules/.bin/typeorm migration:run -d src/config/data-source.ts",
+    "migration:revert": "ts-node ./node_modules/.bin/typeorm migration:revert -d src/config/data-source.ts",
+    "seed": "ts-node src/seeders/seed.ts",
+    "demo": "ts-node demo.ts"
+  },
+  "dependencies": {
+    "typeorm": "^0.3.20",
+    "reflect-metadata": "^0.2.2",
+    "sql.js": "^1.10.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7",
+    "@types/sql.js": "^1.4.9"
+  }
+}
